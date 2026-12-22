@@ -1,0 +1,13 @@
+{
+  "base": "http://127.0.0.1:8000",
+  "checks": [
+    "Dashboard : API connectée, métriques réelles et images chargées",
+    "Démonstration : choix FP et lecture des observations",
+    "Comparaison : changement de modèle, seuil de validation et métriques actualisées",
+    "Import MP4 : décodage FFmpeg, inférence réelle, confirmation et statut hors distribution",
+    "Grad-CAM : calcul réel et superposition affichée",
+    "SQLite : consultation et suppression de l’analyse",
+    "Mobile 390 px : aucun débordement et navigation fonctionnelle"
+  ],
+  "javascript_errors": []
+}

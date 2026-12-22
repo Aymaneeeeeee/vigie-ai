@@ -1,0 +1,434 @@
+{
+  "scientific_files": [
+    {
+      "path": "Vigie/app.py",
+      "bytes": 5629,
+      "sha256": "8db1713c9046ba85fe96644c2818c8524c2e6a5b9ccc2bd8c94afdc756316b11"
+    },
+    {
+      "path": "Vigie/changements.npy",
+      "bytes": 472448,
+      "sha256": "42e241d5e80f2e2503e6e6f6e6305d3b06078c42c06c200ba761136f77861154"
+    },
+    {
+      "path": "Vigie/changements.py",
+      "bytes": 3434,
+      "sha256": "767716a5330993c4ebe6a0fe274df8555b6e6a6b4f699bfb5b695941ff2ab234"
+    },
+    {
+      "path": "Vigie/CREDITS.txt",
+      "bytes": 1010,
+      "sha256": "dcbc24e485daee773a5233d6f899d08aee04f8b632e4f50ac9de431396883378"
+    },
+    {
+      "path": "Vigie/donnees.npz",
+      "bytes": 8018439,
+      "sha256": "214f69ef615042cdbace0d7afc922ae3a6e60d50d5b899ac1430987e0c2c45b6"
+    },
+    {
+      "path": "Vigie/donnees.py",
+      "bytes": 2597,
+      "sha256": "3dac27bd090a8c09349e5b34e923061d63718204548d8872cddf645ed85c7a83"
+    },
+    {
+      "path": "Vigie/experience.py",
+      "bytes": 5520,
+      "sha256": "42dc6f97045f8c96c7db3e2f2996477a94d1064ac1f93adce541d84958a3097b"
+    },
+    {
+      "path": "Vigie/lancer.py",
+      "bytes": 1026,
+      "sha256": "3fd9308bef2927f53d4594a85701209e7809e0d2b67881d80027faa9cb332617"
+    },
+    {
+      "path": "Vigie/modele.py",
+      "bytes": 2921,
+      "sha256": "f836c528e5ba6813adc6905c8d375eea3553cdc2bc74b85bc87401b8545e7b58"
+    },
+    {
+      "path": "Vigie/Rapport_Vigie.pdf",
+      "bytes": 287672,
+      "sha256": "60bc9f29c07ab707e3833c917ccfaeb1086ce2a168fa77e193c10b2f56a3e1bc"
+    },
+    {
+      "path": "Vigie/README.md",
+      "bytes": 7777,
+      "sha256": "a04ae25d859dc9b141c8cb73cdf303e89f326090cfb7164caabe9373b6e78403"
+    },
+    {
+      "path": "Vigie/requirements.txt",
+      "bytes": 115,
+      "sha256": "415844d7e5f55af011f64bd44e015e8d11262ee2d4e7e63e68e4d0c9983348dc"
+    },
+    {
+      "path": "Vigie/resultats/apprentissage.csv",
+      "bytes": 557,
+      "sha256": "c2e825f37a911005e43c7b26db83cb8097109cc2b8a6930d373d8cf1bb2a15ff"
+    },
+    {
+      "path": "Vigie/resultats/bilan.json",
+      "bytes": 1163,
+      "sha256": "7e8d5fd9c8f77edc8ccafa5b5f3172d3168de8b0ac9b320eb21312d97b60c494"
+    },
+    {
+      "path": "Vigie/resultats/comparaison.csv",
+      "bytes": 15037,
+      "sha256": "387dd9f0af39c05abf50dca115656ad2bd99ae9ab72f998e14cc5561a0b4699d"
+    },
+    {
+      "path": "Vigie/resultats/comparaison.json",
+      "bytes": 1083,
+      "sha256": "35570504c01b8e8bb27cbf02e2d36e115e13c574b4578d310c218afdf69f1a96"
+    },
+    {
+      "path": "Vigie/resultats/courbes.png",
+      "bytes": 71918,
+      "sha256": "425fc6d198ec3b6bd4f7b31f78acf3e4854fc907842abca43493b2d01b54c911"
+    },
+    {
+      "path": "Vigie/resultats/detecteur.pt",
+      "bytes": 154661,
+      "sha256": "4a8df2ba5b988d508f7eb97da942daab30365f7d8884271cdba6983db92fdc4e"
+    },
+    {
+      "path": "Vigie/resultats/FN.jpg",
+      "bytes": 50249,
+      "sha256": "ff02f97b40dd109607b87f41c5eae2ad2387eebe7c672d571a7fa912ddab504f"
+    },
+    {
+      "path": "Vigie/resultats/FN.json",
+      "bytes": 592,
+      "sha256": "f0d0f5b7e499ae4377d6f1f797fada8f7ab1754ae5e156cf2b17b0f2c85a5120"
+    },
+    {
+      "path": "Vigie/resultats/FN.npy",
+      "bytes": 4976768,
+      "sha256": "22d516d2912008a1027a253b9f8822684b86672334f9ca34346eefe7ae90985f"
+    },
+    {
+      "path": "Vigie/resultats/FP.jpg",
+      "bytes": 46489,
+      "sha256": "0bd41338eaa4cbc4c6daf2bc6ce81db81e46cfd7434a28802d48ae7a81d5f679"
+    },
+    {
+      "path": "Vigie/resultats/FP.json",
+      "bytes": 630,
+      "sha256": "829f22cc4ecdee8ebfe7b77f4bca405b5cf78d141d48fb2361b3efd098152d37"
+    },
+    {
+      "path": "Vigie/resultats/FP.npy",
+      "bytes": 4976768,
+      "sha256": "78e2c693d0a5c605a0df9d2894c09fa6c144089f980c4a60879a5a02c409fc51"
+    },
+    {
+      "path": "Vigie/resultats/predictions.csv",
+      "bytes": 20916,
+      "sha256": "8829bc4d0ddfcc592c09a30b1c1566b11e197b3996596efeab02fad89625d377"
+    },
+    {
+      "path": "Vigie/resultats/seuils_test.csv",
+      "bytes": 14597,
+      "sha256": "85d47866a466b34518a5783e61465f9dedada7bb0ba7da304b73afc65641f2b6"
+    },
+    {
+      "path": "Vigie/resultats/simulations.csv",
+      "bytes": 1479,
+      "sha256": "d9c8c68022002d6e71e6a401b1ae9a3e4650522e78870d09e1ac41bae8817a7f"
+    },
+    {
+      "path": "Vigie/resultats/traces.json",
+      "bytes": 25466,
+      "sha256": "f6c1c5fc1a7162457486a025157c1ecfec50e95fcdcbca1060b987c714c39224"
+    },
+    {
+      "path": "Vigie/resultats/validation.csv",
+      "bytes": 14421,
+      "sha256": "d048536c81b5952803e4c304bf4154f39e4e6abf2677a09ecc70772427a12811"
+    },
+    {
+      "path": "Vigie/resultats/VN.jpg",
+      "bytes": 59676,
+      "sha256": "2179dd54f58ca21de956269a064f1df55253d7a6382942286be1c5f1f16bb423"
+    },
+    {
+      "path": "Vigie/resultats/VN.json",
+      "bytes": 642,
+      "sha256": "7c647f75ce3bda86861580c59fd328327c494d0e1d3f93296df7c9ddb0cbeca9"
+    },
+    {
+      "path": "Vigie/resultats/VN.npy",
+      "bytes": 4976768,
+      "sha256": "6c83d9f0a37da6a15f5e8fe4427eeb03e9b0a8a6670483722cf22784f87ac656"
+    },
+    {
+      "path": "Vigie/resultats/VP.jpg",
+      "bytes": 47365,
+      "sha256": "469f926ae28d3a165435d67546db8cebbd8ae612a3d0bd4b4b8e8d698d2d17a0"
+    },
+    {
+      "path": "Vigie/resultats/VP.json",
+      "bytes": 566,
+      "sha256": "ecbbe355c435df07ef98a2a97da325eb886e6b8b4df1b901f6e83e830617a679"
+    },
+    {
+      "path": "Vigie/resultats/VP.npy",
+      "bytes": 4976768,
+      "sha256": "c7a29724a7096e8a8be730b9639d1d5d92080d7ea559ed40c1ee20008f0b7945"
+    },
+    {
+      "path": "Vigie/robustesse.py",
+      "bytes": 3497,
+      "sha256": "09bce9c0468162e315d125b99c4ce436cae6f8dc794a61bd17cdf20e7f30ce68"
+    },
+    {
+      "path": "Vigie/sources.json",
+      "bytes": 78984,
+      "sha256": "fe08be9318e3e32bbf6532f5f5667e3baa13277d43e0b90568b1671e92238bbd"
+    },
+    {
+      "path": "Vigie/test_projet.py",
+      "bytes": 1784,
+      "sha256": "f6dcacf80372380062f6443274a3b744a2042f61fedd32221875d93a17c17512"
+    },
+    {
+      "path": "Vigie/versions.txt",
+      "bytes": 328,
+      "sha256": "160a8dd0d9f887c8a157edcf73dc6a209c1eea53b933751e34d492cd742911c4"
+    },
+    {
+      "path": "Vigie/Vigie.html",
+      "bytes": 12783018,
+      "sha256": "5e8c44e215a748a5f70e168ca1abe68f4b4a63ade6b93e48c9d7d0465f3b0b6c"
+    },
+    {
+      "path": "Vigie/Vigie_Colab.ipynb",
+      "bytes": 103431,
+      "sha256": "ff32d7f3d571e32704327cf36f8eff07f98f1e15e8780c08f8591f003bcf7a57"
+    }
+  ],
+  "archive_integrity": [
+    {
+      "path": "Vigie/app.py",
+      "archive_match": true
+    },
+    {
+      "path": "Vigie/changements.npy",
+      "archive_match": true
+    },
+    {
+      "path": "Vigie/changements.py",
+      "archive_match": true
+    },
+    {
+      "path": "Vigie/CREDITS.txt",
+      "archive_match": true
+    },
+    {
+      "path": "Vigie/donnees.npz",
+      "archive_match": true
+    },
+    {
+      "path": "Vigie/donnees.py",
+      "archive_match": true
+    },
+    {
+      "path": "Vigie/experience.py",
+      "archive_match": true
+    },
+    {
+      "path": "Vigie/lancer.py",
+      "archive_match": true
+    },
+    {
+      "path": "Vigie/modele.py",
+      "archive_match": true
+    },
+    {
+      "path": "Vigie/Rapport_Vigie.pdf",
+      "archive_match": true
+    },
+    {
+      "path": "Vigie/README.md",
+      "archive_match": true
+    },
+    {
+      "path": "Vigie/requirements.txt",
+      "archive_match": true
+    },
+    {
+      "path": "Vigie/resultats/apprentissage.csv",
+      "archive_match": true
+    },
+    {
+      "path": "Vigie/resultats/bilan.json",
+      "archive_match": true
+    },
+    {
+      "path": "Vigie/resultats/comparaison.csv",
+      "archive_match": true
+    },
+    {
+      "path": "Vigie/resultats/comparaison.json",
+      "archive_match": true
+    },
+    {
+      "path": "Vigie/resultats/courbes.png",
+      "archive_match": true
+    },
+    {
+      "path": "Vigie/resultats/detecteur.pt",
+      "archive_match": true
+    },
+    {
+      "path": "Vigie/resultats/FN.jpg",
+      "archive_match": true
+    },
+    {
+      "path": "Vigie/resultats/FN.json",
+      "archive_match": true
+    },
+    {
+      "path": "Vigie/resultats/FN.npy",
+      "archive_match": true
+    },
+    {
+      "path": "Vigie/resultats/FP.jpg",
+      "archive_match": true
+    },
+    {
+      "path": "Vigie/resultats/FP.json",
+      "archive_match": true
+    },
+    {
+      "path": "Vigie/resultats/FP.npy",
+      "archive_match": true
+    },
+    {
+      "path": "Vigie/resultats/predictions.csv",
+      "archive_match": true
+    },
+    {
+      "path": "Vigie/resultats/seuils_test.csv",
+      "archive_match": true
+    },
+    {
+      "path": "Vigie/resultats/simulations.csv",
+      "archive_match": true
+    },
+    {
+      "path": "Vigie/resultats/traces.json",
+      "archive_match": true
+    },
+    {
+      "path": "Vigie/resultats/validation.csv",
+      "archive_match": true
+    },
+    {
+      "path": "Vigie/resultats/VN.jpg",
+      "archive_match": true
+    },
+    {
+      "path": "Vigie/resultats/VN.json",
+      "archive_match": true
+    },
+    {
+      "path": "Vigie/resultats/VN.npy",
+      "archive_match": true
+    },
+    {
+      "path": "Vigie/resultats/VP.jpg",
+      "archive_match": true
+    },
+    {
+      "path": "Vigie/resultats/VP.json",
+      "archive_match": true
+    },
+    {
+      "path": "Vigie/resultats/VP.npy",
+      "archive_match": true
+    },
+    {
+      "path": "Vigie/robustesse.py",
+      "archive_match": true
+    },
+    {
+      "path": "Vigie/sources.json",
+      "archive_match": true
+    },
+    {
+      "path": "Vigie/test_projet.py",
+      "archive_match": true
+    },
+    {
+      "path": "Vigie/versions.txt",
+      "archive_match": true
+    },
+    {
+      "path": "Vigie/Vigie.html",
+      "archive_match": true
+    },
+    {
+      "path": "Vigie/Vigie_Colab.ipynb",
+      "archive_match": true
+    }
+  ],
+  "notebook": {
+    "code_cells": 15,
+    "cells_with_saved_outputs": 0,
+    "cells_with_execution_count": 0
+  },
+  "dataset": {
+    "keys": [
+      "group",
+      "split",
+      "y",
+      "times",
+      "type",
+      "x"
+    ],
+    "x_shape": [
+      164,
+      20,
+      1288
+    ],
+    "splits": {
+      "train": 88,
+      "val": 34,
+      "test": 42
+    },
+    "dates": {
+      "train": 44,
+      "val": 17,
+      "test": 21
+    }
+  },
+  "actual_reproduction": [
+    {
+      "issue": "VP",
+      "max_absolute_score_difference": 1.996755599975586e-05,
+      "n_scores": 14
+    },
+    {
+      "issue": "VN",
+      "max_absolute_score_difference": 4.895031452178955e-06,
+      "n_scores": 14
+    },
+    {
+      "issue": "FP",
+      "max_absolute_score_difference": 1.1920928955078125e-06,
+      "n_scores": 14
+    },
+    {
+      "issue": "FN",
+      "max_absolute_score_difference": 5.230307579040527e-06,
+      "n_scores": 14
+    }
+  ],
+  "missing": [
+    "Vigie_T4.zip (le dossier fourni provient de Projet_Vigie.zip)",
+    "Poids sérialisés de la régression logistique",
+    "Sorties et résultats GPU du notebook final"
+  ],
+  "available_model": "resultats/detecteur.pt · EfficientNet-B0 + projection + LSTM · seuil équilibré 0,21",
+  "second_method": "changements.py · statistiques locales + StandardScaler + LogisticRegression · seuil équilibré 0,46 · scores test disponibles, poids absents"
+}

@@ -1,0 +1,10 @@
+Data courtesy of HPWREN, University of California San Diego (https://www.hpwren.ucsd.edu/).
+HPWREN data are not intended to be used as a decision-making tool, or as a replacement for such tools.
+
+FIgLib · © The Regents of the University of California. Archives utilisées à des fins pédagogiques, sous CC BY-NC 4.0 (https://creativecommons.org/licenses/by-nc/4.0/). Les images et extraits ont été décodés, redimensionnés et sélectionnés. Les cartes Grad-CAM, perturbations et annotations de contexte sont des adaptations de ce projet. Aucune approbation par les auteurs des données n’est sous-entendue.
+
+Dewangan, A. et al. (2022). FIgLib & SmokeyNet. Remote Sensing 14(4), 1007. https://doi.org/10.3390/rs14041007
+Index des séquences : https://cdn.hpwren.ucsd.edu/HPWREN-FIgLib-Data/index.html
+Conditions : https://www.hpwren.ucsd.edu/cc.html
+EfficientNet-B0 : Tan et Le (2019), https://proceedings.mlr.press/v97/tan19a.html
+Grad-CAM : Selvaraju et al. (2017), https://arxiv.org/abs/1610.02391

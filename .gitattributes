@@ -1,0 +1,12 @@
+* text=auto
+/Vigie/** -text
+*.sh text eol=lf
+*.ps1 text eol=crlf
+*.cmd text eol=crlf
+*.png binary
+*.jpg binary
+*.pdf binary
+*.pptx binary
+*.npy binary
+*.npz binary
+*.pt binary
