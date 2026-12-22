@@ -29,8 +29,14 @@ Le PowerPoint généré contient 14 diapositives, toutes accompagnées de notes 
 
 - Poids de la régression logistique absents : comparaison précalculée uniquement.
 - Archive T4 et résultats GPU finaux absents ; aucun résultat CPU n’est réétiqueté GPU.
-- GPU/CUDA, caméra USB physique, scripts Linux et autres codecs de caméra non testés sur matériel réel.
+- Caméra USB physique, scripts Linux et autres codecs de caméra non testés sur matériel réel. La vérification CUDA complémentaire est détaillée ci-dessous.
 - MOV/AVI acceptés et décodés par FFmpeg, mais le parcours navigateur complet a utilisé MP4. L’aperçu HTML dépend du codec pris en charge par le navigateur.
 - Une alerte nécessite huit observations ; les vidéos trop courtes au pas choisi donnent une erreur explicite. Les trois vues initiales propres et le plan fixe restent des hypothèses confirmées par l’utilisateur.
 - Un avertissement de dépréciation du TestClient Starlette concernant httpx apparaît dans les tests ; les tests réussissent. Il ne concerne pas le traitement des vidéos par l’application.
 - Le prototype ne démontre pas une détection opérationnelle fiable : les faux positifs du test sont nombreux et aucune fréquence d’alertes par heure n’est évaluée.
+
+## Vérification avant publication GitHub
+
+Les 9 tests API/unitaires ont également réussi avec PyTorch 2.14.1+cu130 et CUDA disponible, incluant une inférence réelle et Grad-CAM. Une incompatibilité du backward cuDNN avec le LSTM en mode évaluation a été corrigée dans l’adaptateur API : Grad-CAM utilise temporairement les kernels natifs, puis restaure le réglage cuDNN. Le modèle reste en mode évaluation et les fichiers scientifiques demeurent inchangés. Le test vérifie aussi ces deux propriétés.
+
+Les 3 tests frontend et la compilation TypeScript/Vite ont été relancés avec succès avant publication. Cette validation logicielle CUDA ne constitue pas une nouvelle expérience scientifique ni les résultats GPU finaux absents du notebook fourni.

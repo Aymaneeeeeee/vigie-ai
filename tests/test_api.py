@@ -47,10 +47,16 @@ def test_xai_validation():
     assert client.post('/api/xai?kind=VP&index=200').status_code==422
 
 def test_actual_lstm_and_gradcam():
+    import torch
+    from backend.core import load_model
     frames=np.load(RESULTS/'VP.npy',allow_pickle=False)
     scores=infer(frames)
     assert len(scores)==14 and np.isfinite(scores).all()
     assert all(0<=p<=1 for p in scores)
+    _,model=load_model()
+    cudnn_enabled=torch.backends.cudnn.enabled
     response=client.post('/api/xai?kind=VP&index=7')
     assert response.status_code==200,response.text
     assert response.json()['overlay'].startswith('data:image/jpeg;base64,')
+    assert not model.training
+    assert torch.backends.cudnn.enabled==cudnn_enabled

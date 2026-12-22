@@ -260,7 +260,11 @@ def xai(key:str|None=None,kind:str|None=None,index:int=Query(7,ge=6,le=239)):
     from modele import gradcam
     try:
         with MODEL_LOCK:
-            net,model=load_model();cam=gradcam(net,model,frames,index)
+            net,model=load_model()
+            # cuDNN's eval-mode RNN does not support the backward pass needed
+            # by Grad-CAM. Keep eval mode and use native kernels for this call.
+            with torch.backends.cudnn.flags(enabled=False):
+                cam=gradcam(net,model,frames,index)
         heat=cv2.applyColorMap((cv2.resize(cam,(384,216))*255).astype(np.uint8),cv2.COLORMAP_INFERNO)
         heat=cv2.cvtColor(heat,cv2.COLOR_BGR2RGB)
         overlay=(frames[index]*.47+heat*.53).astype(np.uint8)
